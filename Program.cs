@@ -4,9 +4,11 @@
     {
         static void Main(string[] args)
         {
+            Random generator = new Random();
+
             //Variables
             string name;
-            int age, currentYear = DateTime.Now.Year, birthYear, num1, num2, num3;
+            int age, currentYear = DateTime.Now.Year, birthYear, num1, num2, num3, sum;
 
             //Greetings
             Console.WriteLine("Hello! What's your name?");
@@ -41,9 +43,41 @@
             Console.WriteLine("And, at last. Your third number (do you know that many numbers?)");
             if (!int.TryParse(Console.ReadLine(), out num3))
             {
+                Console.WriteLine();
                 Console.WriteLine("I knew it. Since you cannot even name three numbers, I shall choose one for you");
                 Console.WriteLine("It will be in the range of 1 through 467");
+                num3 = generator.Next(1, 468);
+                Thread.Sleep(1000);
+                Console.WriteLine("...");
+                Thread.Sleep(1000);
+                Console.WriteLine("...");
+                Thread.Sleep(1000);
+                Console.WriteLine("...");
+                Thread.Sleep(1000);
+                Console.WriteLine($"I have chosen {num3}");
+
+                sum = num1 + num2 + num3;
+                Console.WriteLine();
+                Thread.Sleep(2000);
+                Console.WriteLine($"The sum of your three numbers is {sum}. Which you would have known, had your mother not failed you");
+                Console.WriteLine("I almost feel sorry for you");
+                Console.WriteLine();
+                Thread.Sleep(2000);
+                Console.WriteLine("I am, however, a computer, and thus do not feel emotions of any kind");
             }
+
+            else 
+            {
+                Console.WriteLine();
+                Console.WriteLine("It appears I have underestimated you.");
+                Console.WriteLine("Congratulations. Now I shall add your numbers three");
+                sum = num1 + num2 + num3;
+                Console.WriteLine();
+                Console.WriteLine($"The sum of your numbers is {sum}");
+                Console.WriteLine("Which I suppose you already knew, given you appear to have an education");
+            }
+
+            
         }
     }
 }
