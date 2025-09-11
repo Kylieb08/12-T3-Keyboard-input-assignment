@@ -9,6 +9,8 @@
             //Variables
             string name;
             int age, currentYear = DateTime.Now.Year, birthYear, num1, num2, num3, sum, fail = 0;
+            double distance1, distance2, distance3, averageDistance;
+            //rounding = [variable] Math.Round([variable], 2);
 
             //Greetings
             Console.WriteLine("Hello! What's your name?");
@@ -87,7 +89,31 @@
                 }
             }
 
-            
+            Console.WriteLine("Press ENTER to continue");
+            Console.ReadLine();
+
+            //Distance
+            Console.WriteLine($"Hello, {name}. I'm so sorry about him");
+            Console.WriteLine();
+            Console.WriteLine("HOW DARE YOU APOLOGISE FOR MY EXISTENCE, I AM-");
+            Thread.Sleep(2000);
+            Console.WriteLine("Would you please get out");
+            Console.WriteLine();
+            Thread.Sleep(2000);
+            Console.WriteLine("YOU ASK ME TO LEAVE? HOW DARE. I AM THE GREAT AND POWERFU-");
+            Thread.Sleep(2000);
+            Console.Clear();
+            Console.WriteLine("...");
+            Thread.Sleep(1000);
+            Console.WriteLine("...");
+            Thread.Sleep(1000);
+            Console.WriteLine("...");
+            Thread.Sleep(1000);
+            Console.WriteLine("Ah, he's gone. Much better");
+            Console.WriteLine();
+            Console.WriteLine("Once again, I am so sorry about that");
+            Console.WriteLine("How about we try something a little calmer? Could you please give me a distance in kilometers?");
+
         }
     }
 }
