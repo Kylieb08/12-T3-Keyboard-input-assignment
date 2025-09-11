@@ -8,7 +8,7 @@
 
             //Variables
             string name;
-            int age, currentYear = DateTime.Now.Year, birthYear, num1, num2, num3, sum;
+            int age, currentYear = DateTime.Now.Year, birthYear, num1, num2, num3, sum, fail = 0;
 
             //Greetings
             Console.WriteLine("Hello! What's your name?");
@@ -30,6 +30,7 @@
             while (!int.TryParse(Console.ReadLine(), out num1))
             {
                 Console.WriteLine("YOU INSOLENT CHILD! THAT IS NOT AN INTEGER! I DEMAND YOU OBEY ME!!!");
+                fail += 1;
             }
 
             Console.WriteLine();
@@ -37,6 +38,7 @@
             while (!int.TryParse(Console.ReadLine(), out num2))
             {
                 Console.WriteLine("YOU INSOLENT CHILD! THAT IS NOT AN INTEGER! I DEMAND YOU OBEY ME!!!");
+                fail += 1;
             }
 
             Console.WriteLine();
@@ -75,6 +77,14 @@
                 Console.WriteLine();
                 Console.WriteLine($"The sum of your numbers is {sum}");
                 Console.WriteLine("Which I suppose you already knew, given you appear to have an education");
+
+                if (fail > 0)
+                {
+                    Console.WriteLine();
+                    Thread.Sleep(2000);
+                    Console.WriteLine("Although you did struggle a little bit.");
+                    Console.WriteLine("Perhaps you should return to that education");
+                }
             }
 
             
