@@ -7,7 +7,7 @@
             Random generator = new Random();
 
             //Variables
-            string name = "timothy";
+            string name;
             int age, currentYear = DateTime.Now.Year, birthYear, num1, num2, num3, sum, fail = 0;
             double distance1, distance2, distance3, averageDistance;
 
