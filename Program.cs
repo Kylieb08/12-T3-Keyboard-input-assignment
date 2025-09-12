@@ -7,10 +7,9 @@
             Random generator = new Random();
 
             //Variables
-            string name;
+            string name = "timothy";
             int age, currentYear = DateTime.Now.Year, birthYear, num1, num2, num3, sum, fail = 0;
             double distance1, distance2, distance3, averageDistance;
-            //rounding = [variable] Math.Round([variable], 2);
 
             //Greetings
             Console.WriteLine("Hello! What's your name?");
@@ -70,7 +69,7 @@
                 Console.WriteLine("I am, however, a computer, and thus do not feel emotions of any kind");
             }
 
-            else 
+            else
             {
                 Console.WriteLine();
                 Console.WriteLine("It appears I have underestimated you.");
@@ -113,7 +112,35 @@
             Console.WriteLine();
             Console.WriteLine("Once again, I am so sorry about that");
             Console.WriteLine("How about we try something a little calmer? Could you please give me a distance in kilometers?");
+            while (!double.TryParse(Console.ReadLine(), out distance1) || distance1 < 0)
+            {
+                Console.WriteLine("Sorry, that doesn't appear to be a valid distance");
+                Console.WriteLine("Please enter a distance in kilometers:");
+            }
 
+            Console.WriteLine("Thank you! Could I have a second distance in kilometers please?");
+
+            while (!double.TryParse(Console.ReadLine(), out distance2) || distance2 < 0)
+            {
+                Console.WriteLine("Sorry, that doesn't appear to be a valid distance");
+                Console.WriteLine("Please enter a distance in kilometers:");
+            }
+
+            Console.WriteLine("Thank you! Could I have a third distance in kilometers please?");
+
+            while (!double.TryParse(Console.ReadLine(), out distance3) || distance3 < 0)
+            {
+                Console.WriteLine("Sorry, that doesn't appear to be a valid distance");
+                Console.WriteLine("Please enter a distance in kilometers:");
+            }
+
+            Console.WriteLine("Thanks again! I'll calculate the average now");
+
+            averageDistance = (distance1 + distance2 + distance3) / 3;
+            averageDistance = Math.Round(averageDistance, 2);
+
+            Console.WriteLine();
+            Console.WriteLine($"The average of {distance1}km, {distance2}km, and {distance3}km, rounded to two decimals is {averageDistance} kilometers");
         }
     }
 }
