@@ -9,7 +9,7 @@
             //Variables
             string name;
             int age, currentYear = DateTime.Now.Year, birthYear, num1, num2, num3, sum, fail = 0;
-            double distance1, distance2, distance3, averageDistance;
+            double distance1, distance2, distance3, averageDistance, a, b, c;
 
             //Greetings
             Console.WriteLine("Hello! What's your name?");
@@ -142,5 +142,7 @@
             Console.WriteLine();
             Console.WriteLine($"The average of {distance1}km, {distance2}km, and {distance3}km, rounded to two decimals is {averageDistance} kilometers");
         }
+
+        //Hypotenuse
     }
 }
